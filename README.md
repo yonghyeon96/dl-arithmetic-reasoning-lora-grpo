@@ -11,13 +11,13 @@ Inference uses one fixed prompt (`p4`: a calculator system message plus one work
 
 ## Results
 
-| Model | Validation (300) | Easy / medium / hard | Kaggle public |
-| --- | --- | --- | --- |
-| Frozen Qwen, supplied prompt | 140 (46.7%) | 95 / 42 / 3 | |
-| Supplied GRPO baseline (150 steps, lr 2e-5) | 141 (47.0%) | 96 / 43 / 2 | |
-| GRPO, prompt p4, lr 1e-4 | 280 (93.3%) | 99 / 97 / 84 | 0.92222 |
-| SFT only (sft\_p4) | 294 (98.0%) | 99 / 99 / 96 | |
-| **SFT + GRPO (sft\_grpo, final)** | **289 (96.3%)** | 99 / 100 / 90 | **0.98888** |
+| Model | Validation (300) | Easy / medium / hard | Kaggle public (180) | Kaggle private (420) |
+| --- | --- | --- | --- | --- |
+| Frozen Qwen, supplied prompt | 140 (46.7%) | 95 / 42 / 3 | | |
+| Supplied GRPO baseline (150 steps, lr 2e-5) | 141 (47.0%) | 96 / 43 / 2 | | |
+| GRPO, prompt p4, lr 1e-4 | 280 (93.3%) | 99 / 97 / 84 | 0.92222 | 0.93809 |
+| SFT only (sft\_p4) | 294 (98.0%) | 99 / 99 / 96 | | |
+| **SFT + GRPO (sft\_grpo, final)** | **289 (96.3%)** | 99 / 100 / 90 | **0.98888** | **0.96904** |
 
 All runs, controlled comparisons, error analysis, GRPO diagnostics, compute and memory are in [docs/REPORT_NOTES.md](docs/REPORT_NOTES.md).
 
@@ -31,7 +31,7 @@ All runs, controlled comparisons, error analysis, GRPO diagnostics, compute and 
 | `colab_run.ipynb` | Executed Colab notebook (Tesla T4) with every run, its logs, metrics and plots |
 | `colab_cell15.py`–`colab_cell17.py` | Source of the later notebook cells (SFT, v2 solutions, beta/loss variants) |
 | `submission_grpo.csv` | Final submitted Kaggle file (600 rows, `id,answer`) |
-| `runs/colab/sft_grpo/adapter/` | Final adapter (`adapter_config.json`, `adapter_model.safetensors`) |
+| `runs/colab/sft_grpo/adapter/` | Final adapter (`adapter_config.json`, `adapter_model.safetensors`); `stats.json` and `history.json` of that run are one level up. Also on [Google Drive](https://drive.google.com/drive/folders/1dGslfWaZNt_YGoZlAqgT5POSq2z-0-7A) |
 | `baseline_cpu.py`, `docs/CPU_WORKFLOW.md`, `tests/`, `runs/cpu/` | CPU reproduction of the frozen and supplied-GRPO baselines |
 | `train.csv`, `validation.csv`, `test.csv`, `sample_submission.csv` | Course data |
 

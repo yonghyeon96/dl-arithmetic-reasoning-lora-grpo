@@ -1,0 +1,20 @@
+{
+  "trainable_parameters": 540672,
+  "seconds": 300.4547476099997,
+  "peak_allocated_gib": 1.1849751472473145,
+  "gpu": "Tesla T4",
+  "steps": 100,
+  "seed": 42,
+  "lr": 0.0001,
+  "rank": 8,
+  "prompt": "p4",
+  "prompt_text": [
+    "You are a calculator. Show the working as plain-text lines of the form \"a op b = c\", one operation per line, with no words and no LaTeX. The last line must be FINAL: followed by the integer answer.",
+    "Calculate {e}. Use standard order of operations.\nExample for (52 - 19) * 7:\n52 - 19 = 33\n33 * 7 = 231\nFINAL: 231"
+  ],
+  "max_completion_tokens": 128,
+  "max_prompt_tokens": 256,
+  "num_generations": 4,
+  "temperature": 0.9,
+  "init_adapter": "/content/drive/MyDrive/dl_p2_runs/sft_p4/adapter"
+}
