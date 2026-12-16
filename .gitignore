@@ -1,0 +1,13 @@
+.venv-cpu/
+__pycache__/
+*.py[cod]
+*.pid
+# editor/agent tooling, not part of the project
+.github/
+# course brief (not ours to republish)
+docs/PROJECT_DESCRIPTION*.md
+# optimizer checkpoints and tokenizer copies (the code loads the tokenizer from the base model)
+runs/**/checkpoint-*/
+runs/**/adapter/tokenizer.json
+runs/**/adapter/vocab.json
+runs/**/adapter/merges.txt

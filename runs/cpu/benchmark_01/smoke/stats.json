@@ -1,0 +1,36 @@
+{
+  "device": "cpu",
+  "dtype": "float32",
+  "gpu": null,
+  "peak_allocated_gib": null,
+  "trainable_parameters": 540672,
+  "steps": 3,
+  "global_step": 3,
+  "steps_this_invocation": 3,
+  "seed": 42,
+  "threads": 8,
+  "training_rows": 1800,
+  "loading_seconds": 1.396071099996334,
+  "training_seconds": 57.05282780001289,
+  "saving_seconds": 0.32468920000246726,
+  "seconds": 58.922764199989615,
+  "step_timings": [
+    {
+      "step": 1,
+      "seconds": 27.02925399999367
+    },
+    {
+      "step": 2,
+      "seconds": 17.046771699999226
+    },
+    {
+      "step": 3,
+      "seconds": 12.467211200011661
+    }
+  ],
+  "steady_step_seconds": 14.756991450005444,
+  "estimated_150_step_training_seconds": 2225.820980050805,
+  "estimate_note": "Training-only estimate from this run; excludes preparation, evaluation and further experiments.",
+  "process_rss_gib": 2.700634002685547,
+  "process_peak_rss_gib": 3.215320587158203
+}

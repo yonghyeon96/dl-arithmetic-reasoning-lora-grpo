@@ -1,0 +1,19 @@
+{
+  "file": "runs\\cpu\\safety\\base_test.csv",
+  "header": [
+    "id",
+    "answer"
+  ],
+  "data_rows": 600,
+  "all_rows_two_columns": true,
+  "duplicate_ids": 0,
+  "template_id_set_match": true,
+  "template_order_match": true,
+  "all_answers_integers": true,
+  "raw_generation_parser_match": true,
+  "invalid": 3,
+  "hit_token_limit": 2,
+  "inference_seconds": 229.94862250000006,
+  "loading_seconds": 5.39777189999586,
+  "command_exit_code": 0
+}

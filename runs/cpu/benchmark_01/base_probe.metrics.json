@@ -1,0 +1,106 @@
+{
+  "run_config": {
+    "created_utc": "2026-12-14T02:07:21.425896+00:00",
+    "command": [
+      "C:\\Users\\krisb\\DL_project2\\.venv-cpu\\Scripts\\python.exe",
+      "baseline_cpu.py",
+      "predict",
+      "--data",
+      "validation.csv",
+      "--limit",
+      "20",
+      "--batch",
+      "4",
+      "--threads",
+      "8",
+      "--output",
+      "runs/cpu/benchmark_01/base_probe.csv"
+    ],
+    "arguments": {
+      "mode": "predict",
+      "threads": 8,
+      "seed": 42,
+      "data": "validation.csv",
+      "output": "runs\\cpu\\benchmark_01\\base_probe.csv",
+      "adapter": null,
+      "batch": 4,
+      "limit": 20,
+      "max_new_tokens": 64
+    },
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "base_model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "device": "cpu",
+    "dtype": "float32",
+    "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "packages": {
+      "torch": "2.10.0",
+      "transformers": "4.52.4",
+      "trl": "0.18.1",
+      "peft": "0.15.2",
+      "accelerate": "1.7.0",
+      "datasets": "3.6.0"
+    },
+    "data_sha256": "0c2139d34d23c79f4ba95cef71052e0a715ee4f5d57afa69df458c29d7916731",
+    "source_sha256": {
+      "baseline_cpu.py": "ed8923ba2405df5eed5776ce852f235d496ee0f4905c1d5d2a64750e16dc51ee",
+      "reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db"
+    },
+    "prompt_template": [
+      {
+        "role": "user",
+        "content": "Calculate {expression}. Use standard order of operations. Show brief working if helpful. End with a separate line FINAL: followed by the integer answer. For example: FINAL: 42"
+      }
+    ],
+    "invalid_answer": -999999
+  },
+  "rows": 20,
+  "partial_evaluation": true,
+  "loading_seconds": 5.7169405999884475,
+  "inference_seconds": 7.2550154000055045,
+  "seconds_per_question": 0.3627507700002752,
+  "batch_seconds": [
+    1.4111968000070192,
+    1.29385829999228,
+    1.3365849999827333,
+    1.3187672999920323,
+    1.8943347999884281
+  ],
+  "invalid": 0,
+  "hit_token_limit": 0,
+  "accuracy": {
+    "all": {
+      "total": 20,
+      "correct": 10,
+      "accuracy": 0.5,
+      "invalid": 0,
+      "valid_but_wrong": 10
+    },
+    "easy": {
+      "total": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "invalid": 0,
+      "valid_but_wrong": 0
+    },
+    "medium": {
+      "total": 9,
+      "correct": 4,
+      "accuracy": 0.4444444444444444,
+      "invalid": 0,
+      "valid_but_wrong": 5
+    },
+    "hard": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "invalid": 0,
+      "valid_but_wrong": 5
+    }
+  },
+  "gpu": null,
+  "peak_allocated_gib": null,
+  "process_rss_gib": 2.2971343994140625,
+  "process_peak_rss_gib": 3.1777725219726562
+}

@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-12-14T02:04:16.864451+00:00",
+  "command": [
+    "C:\\Users\\krisb\\DL_project2\\.venv-cpu\\Scripts\\python.exe",
+    "baseline_cpu.py",
+    "train",
+    "--steps",
+    "3",
+    "--threads",
+    "8",
+    "--output",
+    "runs/cpu/smoke"
+  ],
+  "arguments": {
+    "mode": "train",
+    "threads": 8,
+    "seed": 42,
+    "data": "train.csv",
+    "output": "runs\\cpu\\smoke",
+    "steps": 3,
+    "rank": 8,
+    "lr": 2e-05,
+    "max_completion_tokens": 64,
+    "save_every": 25,
+    "resume_from_checkpoint": null
+  },
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "base_model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "cpu",
+  "dtype": "float32",
+  "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "packages": {
+    "torch": "2.10.0",
+    "transformers": "4.52.4",
+    "trl": "0.18.1",
+    "peft": "0.15.2",
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0"
+  },
+  "data_sha256": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6",
+  "source_sha256": {
+    "baseline_cpu.py": "ed8923ba2405df5eed5776ce852f235d496ee0f4905c1d5d2a64750e16dc51ee",
+    "reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db"
+  },
+  "prompt_template": [
+    {
+      "role": "user",
+      "content": "Calculate {expression}. Use standard order of operations. Show brief working if helpful. End with a separate line FINAL: followed by the integer answer. For example: FINAL: 42"
+    }
+  ],
+  "invalid_answer": -999999,
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "trainable_parameters": 540672
+}
